@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Autumn-27/norma/tool"
+	"github.com/alifsuryadi/nalar/tool"
 )
 
 func sampleNotes() []tool.Notification {

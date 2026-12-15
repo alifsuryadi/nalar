@@ -11,8 +11,8 @@ import (
 	"encoding/json"
 	"sync"
 
-	"github.com/Autumn-27/norma/permission"
-	"github.com/Autumn-27/norma/tool"
+	"github.com/alifsuryadi/nalar/permission"
+	"github.com/alifsuryadi/nalar/tool"
 )
 
 // Approver is the host's plan-approval callback (a CLI prompt, a GUI, or an

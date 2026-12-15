@@ -6,9 +6,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Autumn-27/norma/llm"
-	"github.com/Autumn-27/norma/permission"
-	"github.com/Autumn-27/norma/tool"
+	"github.com/alifsuryadi/nalar/llm"
+	"github.com/alifsuryadi/nalar/permission"
+	"github.com/alifsuryadi/nalar/tool"
 )
 
 // scriptedModel returns one preset event sequence per call, driving the loop

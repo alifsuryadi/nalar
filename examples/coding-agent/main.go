@@ -23,13 +23,13 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Autumn-27/norma/agentcore"
-	"github.com/Autumn-27/norma/compaction"
-	"github.com/Autumn-27/norma/harness"
-	"github.com/Autumn-27/norma/hook"
-	"github.com/Autumn-27/norma/llm"
-	"github.com/Autumn-27/norma/permission"
-	"github.com/Autumn-27/norma/tool"
+	"github.com/alifsuryadi/nalar/agentcore"
+	"github.com/alifsuryadi/nalar/compaction"
+	"github.com/alifsuryadi/nalar/harness"
+	"github.com/alifsuryadi/nalar/hook"
+	"github.com/alifsuryadi/nalar/llm"
+	"github.com/alifsuryadi/nalar/permission"
+	"github.com/alifsuryadi/nalar/tool"
 )
 
 func main() {

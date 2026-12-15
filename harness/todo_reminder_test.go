@@ -5,8 +5,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Autumn-27/norma/llm"
-	"github.com/Autumn-27/norma/tool"
+	"github.com/alifsuryadi/nalar/llm"
+	"github.com/alifsuryadi/nalar/tool"
 )
 
 func asst(text string) llm.Message {

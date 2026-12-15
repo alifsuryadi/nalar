@@ -14,15 +14,15 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Autumn-27/norma/compaction"
-	"github.com/Autumn-27/norma/harness"
-	"github.com/Autumn-27/norma/llm"
-	"github.com/Autumn-27/norma/memory"
-	"github.com/Autumn-27/norma/permission"
-	"github.com/Autumn-27/norma/plan"
-	"github.com/Autumn-27/norma/skill"
-	"github.com/Autumn-27/norma/tool"
-	"github.com/Autumn-27/norma/transcript"
+	"github.com/alifsuryadi/nalar/compaction"
+	"github.com/alifsuryadi/nalar/harness"
+	"github.com/alifsuryadi/nalar/llm"
+	"github.com/alifsuryadi/nalar/memory"
+	"github.com/alifsuryadi/nalar/permission"
+	"github.com/alifsuryadi/nalar/plan"
+	"github.com/alifsuryadi/nalar/skill"
+	"github.com/alifsuryadi/nalar/tool"
+	"github.com/alifsuryadi/nalar/transcript"
 )
 
 // Options configures a Session (FR-07).

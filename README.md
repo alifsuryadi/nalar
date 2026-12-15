@@ -1,12 +1,12 @@
-# Norma
+# Nalar
 
-A general-purpose **Agent Harness SDK in Go**. Norma is the engine that turns a language model into an autonomous agent: a streaming tool-use loop that lets a model read, run, and reason its way through a task while you keep control of the prompt, the tools, and the safety boundary.
+A general-purpose **Agent Harness SDK in Go**. Nalar is the engine that turns a language model into an autonomous agent: a streaming tool-use loop that lets a model read, run, and reason its way through a task while you keep control of the prompt, the tools, and the safety boundary.
 
 You point it at any model (via the **Anthropic** *or* **OpenAI** wire format), drive it with a **host-controlled system prompt**, and extend it with your own tools, permission policy, hooks, and subagents. It ships as a focused, near-dependency-free library — the loop, scheduler, and safety boundary are provider- and scenario-agnostic: they don't know whether they're driving a coding agent, a security auditor, or a customer-support bot.
 
 **What you get out of the box:** dual-format streaming, a fail-closed tool system with the standard file/shell toolset, a four-stage permission pipeline, automatic context-window management, lifecycle hooks, subagents, MCP, plan mode, long-term memory, a skill system, background tasks, and multi-agent coordination — all behind one stateful `Session`.
 
-Module path: `github.com/Autumn-27/norma` · Go 1.23+ (uses `iter`).
+Module path: `github.com/alifsuryadi/nalar` · Go 1.23+ (uses `iter`).
 
 ## Packages
 
@@ -82,3 +82,15 @@ Coverage: both provider adapters over `httptest` SSE; the loop end-to-end with a
 ## Scope
 
 Implements the core loop, dual providers, tools, the full permission pipeline, compaction, hooks, subagents, and MCP — plus plan mode, long-term memory, the skill system, background tasks, deferred tools, transcript persistence with resume, and coordinator multi-agent orchestration.
+
+## Credits
+
+Nalar is based on [Norma](https://github.com/Autumn-27/Norma) by Autumn-27 (and the fork by [BaaRai](https://github.com/BaaRai/Norma)), licensed under the Apache License 2.0. Modified by PT Visionet Data Internasional since December 2026.
+
+The `noa` package contains code ported from acp-kernel (MIT, Copyright © 2026 ranxianglei), as noted in its source files.
+
+See [NOTICE](NOTICE) for the list of changes and [LICENSE](LICENSE) for the full license text.
+
+## License
+
+Apache License 2.0 — see [LICENSE](LICENSE). The original copyright notice (Copyright 2026 Autumn-27) is kept unchanged.

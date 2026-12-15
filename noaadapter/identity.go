@@ -1,4 +1,4 @@
-// Package noaadapter wires the pure noa engine into Norma: it projects
+// Package noaadapter wires the pure noa engine into Nalar: it projects
 // llm.Message into noa's flat representation and back, persists state and
 // archives, and exposes the Compress tool.
 //

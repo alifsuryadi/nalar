@@ -290,7 +290,7 @@ func (s *Session) notePriorTurnOutcome(msgs []llm.Message) {
 
 // isRealUserTurn distinguishes a person speaking from a packaged tool result.
 //
-// Norma carries tool results in Role: user messages, so the role alone says
+// Nalar carries tool results in Role: user messages, so the role alone says
 // nothing; the absence of any tool_result block is what marks a real turn.
 func isRealUserTurn(m llm.Message) bool {
 	if m.Role != llm.RoleUser {

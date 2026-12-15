@@ -134,7 +134,7 @@ type Options struct {
 	// WebSearchBackend == "keenable".
 	KeenableSearchAPIKey string
 	// KeenableSearchTitle is sent as X-Keenable-Title (required on the keyless
-	// path). Empty defaults to "Norma" in the tool. Only used when
+	// path). Empty defaults to "Nalar" in the tool. Only used when
 	// WebSearchBackend == "keenable".
 	KeenableSearchTitle string
 	// DeepSeekSearch* configure the "deepseek" backend, which has no search API

@@ -30,7 +30,7 @@ import (
 //	                                     messages (orphaned tool pairs, absorbed
 //	                                     and filtered messages) every turn
 //
-// Norma's Session.resolveTokenCount does neither: it sums Project(msgs) — the
+// Nalar's Session.resolveTokenCount does neither: it sums Project(msgs) — the
 // whole raw history — so the number only ever grows and a compression that
 // removes 40k tokens from the request leaves it untouched.
 
@@ -355,7 +355,7 @@ func TestProviderReportedSizeIsNotDiscardedAsDrift(t *testing.T) {
 // ---------------------------------------------------------------------------
 
 // Upstream fixed the reporting surfaces alongside the transform (#289 Fix B:
-// acp_status must read the sent view, not the raw estimate). Norma's equivalent
+// acp_status must read the sent view, not the raw estimate). Nalar's equivalent
 // is Session.tokensBefore, which the Compress panel prints as its headline
 // "before" figure — so a wrong count is not only acted on, it is reported to
 // the model and to the user as fact.

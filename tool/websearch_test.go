@@ -122,7 +122,7 @@ func TestKeenableSearchParse(t *testing.T) {
 		if r.Method != http.MethodPost {
 			t.Errorf("want POST, got %s", r.Method)
 		}
-		if got := r.Header.Get("X-Keenable-Title"); got != "Norma" {
+		if got := r.Header.Get("X-Keenable-Title"); got != "Nalar" {
 			t.Errorf("missing/incorrect title header: %q", got)
 		}
 		if got := r.Header.Get("X-API-Key"); got != "" {
@@ -137,7 +137,7 @@ func TestKeenableSearchParse(t *testing.T) {
 	}))
 	defer srv.Close()
 
-	p := &keenableProvider{title: "Norma", client: srv.Client(), endpoint: srv.URL}
+	p := &keenableProvider{title: "Nalar", client: srv.Client(), endpoint: srv.URL}
 	res, err := p.Search(context.Background(), "q", 5)
 	if err != nil {
 		t.Fatalf("Search: %v", err)
@@ -183,7 +183,7 @@ func TestKeenableHTTPError(t *testing.T) {
 		w.WriteHeader(http.StatusUnauthorized)
 	}))
 	defer srv.Close()
-	p := &keenableProvider{apiKey: "k", title: "Norma", client: srv.Client(), endpoint: srv.URL}
+	p := &keenableProvider{apiKey: "k", title: "Nalar", client: srv.Client(), endpoint: srv.URL}
 	if _, err := p.Search(context.Background(), "q", 5); err == nil {
 		t.Fatal("expected error on HTTP 401")
 	}
@@ -195,7 +195,7 @@ func TestKeenableRateLimitRetryAfter(t *testing.T) {
 		w.WriteHeader(http.StatusTooManyRequests)
 	}))
 	defer srv.Close()
-	p := &keenableProvider{title: "Norma", client: srv.Client(), endpoint: srv.URL}
+	p := &keenableProvider{title: "Nalar", client: srv.Client(), endpoint: srv.URL}
 	_, err := p.Search(context.Background(), "q", 5)
 	if err == nil || !strings.Contains(err.Error(), "429") || !strings.Contains(err.Error(), "Retry-After: 17") {
 		t.Fatalf("want 429 error carrying Retry-After, got %v", err)

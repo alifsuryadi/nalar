@@ -58,5 +58,5 @@ var AlwaysProtectedTools = []string{CompressToolName}
 // fully compressible; this is not the same thing as Config.ProtectedTools,
 // which is a hard exclusion.
 //
-// These are Norma's tool names (CamelCase), not upstream's lowercase ones.
+// These are Nalar's tool names (CamelCase), not upstream's lowercase ones.
 var NeverPreserveRecentTools = []string{"Read", "Grep", "Glob", "Bash", "LS"}

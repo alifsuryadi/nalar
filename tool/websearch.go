@@ -50,7 +50,7 @@ type WebSearchConfig struct {
 	// /v1/search/public endpoint is used (X-Keenable-Title is always sent).
 	// Keenable is opt-in: it is only used when Backend == "keenable".
 	KeenableAPIKey string
-	// KeenableTitle is sent as X-Keenable-Title. Empty defaults to "Norma".
+	// KeenableTitle is sent as X-Keenable-Title. Empty defaults to "Nalar".
 	// Required by the keyless public endpoint; also sent on the keyed path.
 	KeenableTitle string
 	// DeepSeekBaseURL / DeepSeekAPIKey / DeepSeekModel configure the "deepseek"
@@ -461,7 +461,7 @@ func (p *tavilyProvider) Search(ctx context.Context, query string, limit int) ([
 const (
 	keenablePublicEndpoint = "https://api.keenable.ai/v1/search/public"
 	keenableKeyedEndpoint  = "https://api.keenable.ai/v1/search"
-	keenableDefaultTitle   = "Norma"
+	keenableDefaultTitle   = "Nalar"
 )
 
 type keenableProvider struct {

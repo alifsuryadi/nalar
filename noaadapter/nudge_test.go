@@ -145,7 +145,7 @@ func TestNudgeSuppressionResetsOnUserTurn(t *testing.T) {
 	}
 }
 
-// Norma packs tool results into user-role messages, so the role alone cannot
+// Nalar packs tool results into user-role messages, so the role alone cannot
 // distinguish a person speaking from a tool answering.
 func TestIsRealUserTurn(t *testing.T) {
 	if !isRealUserTurn(userText("hello")) {
